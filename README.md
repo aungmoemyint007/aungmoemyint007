@@ -52,7 +52,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aungmoemyint007/aungmoemyint007/akatsuki-output/akatsuki-snake.svg" />
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 <p align="center">
