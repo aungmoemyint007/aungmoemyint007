@@ -1,60 +1,43 @@
-# Hi, I'm Aung Moe Myint 👋
+# Aung Moe Myint
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Cybersecurity+%7C+Red+Team;Cloud+Security+%7C+DevSecOps;CTF+Player+%40+UIT+Wisdoms" />
-</p>
+**Cybersecurity Student | Blue Team & DevSecOps | Cloud Security**
 
----
+University of Information Technology (UIT), Myanmar · CTF player, UIT Wisdoms
 
-## `$ whoami`
+I am developing practical skills in security analysis, digital forensics, cloud infrastructure and security automation through university projects, authorized CTF competitions and hands-on labs. My interests include defensive security, web application security and secure software delivery.
 
-- 🎓 Cybersecurity Student @ University of Information Technology (UIT)
-- 🔴 Interested in Red Team, Web Exploitation & Digital Forensics
-- ☁️ Exploring AWS Cloud Security & DevSecOps
-- 🏴‍☠️ CTF Player @ UIT Wisdoms
+## Selected projects
 
-## `$ tech-stack`
+| Project | Focus |
+| --- | --- |
+| [Containerized 3-Tier User Management System](https://github.com/aungmoemyint007/containerized-3tier-user-management-system) | Flask REST API, PostgreSQL, Docker and cloud deployment documentation |
+| [Network IP Calculator](https://github.com/aungmoemyint007/Network-IP-Calculator) | Networking practice |
+| [CCNA Lab](https://github.com/aungmoemyint007/CCNA-Lab) | Network fundamentals and lab practice |
 
-**Security**
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-</p>
+## Technical toolkit
 
-**Cloud & Infrastructure**
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-</p>
+- **Security:** Kali Linux, Burp Suite, Wireshark; web security and digital forensics
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, Terraform (learning and lab practice)
+- **Programming & systems:** Python, Bash, Linux, Git
+- **Current focus:** Blue Team analysis, DevSecOps and security automation
 
-**Programming & Systems**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
+## CTF achievements
 
----
+| Competition | Result |
+| --- | --- |
+| UIT CTF 2026 | Champion |
+| Myanmar Cyber Security Challenge (MCSC) 2026 | Champion |
+| Myanmar Cyber Security Challenge (MCSC) 2025 | Rank 4 |
+| Myanmar Cyber Security Challenge (MCSC) 2024 | Rank 17 |
 
-## `$ achievements`
+## Learning resources
 
-- 🏆 **UIT CTF 2026** — Champion
-- 🏆 **Myanmar Cyber Security Challenge (MCSC) 2026** — Champion
-- 🥇 **Myanmar Cyber Security Challenge (MCSC) 2025** — Rank 4
-- 🥇 **Myanmar Cyber Security Challenge (MCSC) 2024** — Rank 17
+- [DevOps Projects](https://github.com/aungmoemyint007/DevOps-Projects) — upstream learning collection by [NotHarshhaa](https://github.com/NotHarshhaa/DevOps-Projects), not an original personal project.
 
-**Long-term participant in the Myanmar Cyber Security Challenge (2024–2026)**
+## Career interests
 
----
+Cybersecurity internships and entry-level opportunities in SOC / Blue Team, DevSecOps and cloud security.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
+[Explore my public repositories](https://github.com/aungmoemyint007?tab=repositories)
 
-<p align="center">
-  <i>Think like an attacker. Build with security in mind.</i>
-</p>
+*Think like an attacker. Build with security in mind.*
