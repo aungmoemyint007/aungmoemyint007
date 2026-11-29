@@ -1,0 +1,31 @@
+name: Akatsuki contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/akatsuki-snake.yml']
+permissions:
+  contents: write
+concurrency:
+  group: akatsuki-snake
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: aungmoemyint007
+          outputs: |
+            dist/akatsuki-snake.svg?color_snake=%23ff2233&color_dots=%23201318,%23591820,%23a32232,%23ee3344,%23ff7788
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: akatsuki-output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
